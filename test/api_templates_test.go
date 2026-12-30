@@ -48,6 +48,20 @@ func Test_templatefox_TemplatesAPIService(t *testing.T) {
 
 	})
 
+	t.Run("Test TemplatesAPIService DeleteTemplate", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var templateId string
+
+		resp, httpRes, err := apiClient.TemplatesAPI.DeleteTemplate(context.Background(), templateId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
 	t.Run("Test TemplatesAPIService DeleteTemplateVersion", func(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
@@ -63,11 +77,39 @@ func Test_templatefox_TemplatesAPIService(t *testing.T) {
 
 	})
 
+	t.Run("Test TemplatesAPIService DuplicateTemplate", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var templateId string
+
+		resp, httpRes, err := apiClient.TemplatesAPI.DuplicateTemplate(context.Background(), templateId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
 	t.Run("Test TemplatesAPIService GetAuthoringContract", func(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
 		resp, httpRes, err := apiClient.TemplatesAPI.GetAuthoringContract(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test TemplatesAPIService GetTemplate", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var templateId string
+
+		resp, httpRes, err := apiClient.TemplatesAPI.GetTemplate(context.Background(), templateId).Execute()
 
 		require.Nil(t, err)
 		require.NotNil(t, resp)
@@ -117,6 +159,32 @@ func Test_templatefox_TemplatesAPIService(t *testing.T) {
 
 	})
 
+	t.Run("Test TemplatesAPIService GetTemplateSampleData", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var templateId string
+
+		resp, httpRes, err := apiClient.TemplatesAPI.GetTemplateSampleData(context.Background(), templateId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test TemplatesAPIService ListTemplateExamples", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		resp, httpRes, err := apiClient.TemplatesAPI.ListTemplateExamples(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
 	t.Run("Test TemplatesAPIService ListTemplateVersions", func(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
@@ -143,11 +211,110 @@ func Test_templatefox_TemplatesAPIService(t *testing.T) {
 
 	})
 
+	t.Run("Test TemplatesAPIService PreviewSavedTemplate", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var templateId string
+
+		resp, httpRes, err := apiClient.TemplatesAPI.PreviewSavedTemplate(context.Background(), templateId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
 	t.Run("Test TemplatesAPIService PreviewTemplate", func(t *testing.T) {
 
 		t.Skip("skip test")  // remove to run test
 
 		resp, httpRes, err := apiClient.TemplatesAPI.PreviewTemplate(context.Background()).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test TemplatesAPIService ReplaceTemplateColor", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var templateId string
+
+		resp, httpRes, err := apiClient.TemplatesAPI.ReplaceTemplateColor(context.Background(), templateId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test TemplatesAPIService ReplaceTemplateFont", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var templateId string
+
+		resp, httpRes, err := apiClient.TemplatesAPI.ReplaceTemplateFont(context.Background(), templateId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test TemplatesAPIService ReplaceTemplateText", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var templateId string
+
+		resp, httpRes, err := apiClient.TemplatesAPI.ReplaceTemplateText(context.Background(), templateId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test TemplatesAPIService RestoreTemplateVersion", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var templateId string
+		var versionNumber int32
+
+		resp, httpRes, err := apiClient.TemplatesAPI.RestoreTemplateVersion(context.Background(), templateId, versionNumber).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test TemplatesAPIService SetTemplateSampleData", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var templateId string
+
+		resp, httpRes, err := apiClient.TemplatesAPI.SetTemplateSampleData(context.Background(), templateId).Execute()
+
+		require.Nil(t, err)
+		require.NotNil(t, resp)
+		assert.Equal(t, 200, httpRes.StatusCode)
+
+	})
+
+	t.Run("Test TemplatesAPIService UpdateTemplate", func(t *testing.T) {
+
+		t.Skip("skip test")  // remove to run test
+
+		var templateId string
+
+		resp, httpRes, err := apiClient.TemplatesAPI.UpdateTemplate(context.Background(), templateId).Execute()
 
 		require.Nil(t, err)
 		require.NotNil(t, resp)
